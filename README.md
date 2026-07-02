@@ -1,1 +1,2 @@
 # staker
+stake
